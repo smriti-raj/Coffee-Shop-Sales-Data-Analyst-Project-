@@ -67,8 +67,9 @@ KPI Design
 Interactive Reporting
 📸 Dashboard Preview
 
-Add screenshots of your Power BI dashboard here for a better GitHub presentation.
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/30faeef3-548b-4657-894e-b6f6ed250b27" />
 
 ⭐ Project Outcome
+
 
 This dashboard enables business stakeholders to monitor sales performance, identify revenue opportunities, optimize inventory, and make data-driven decisions through an interactive Power BI reporting solution.
