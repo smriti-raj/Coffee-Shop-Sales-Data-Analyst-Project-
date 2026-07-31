@@ -65,9 +65,19 @@ Business Intelligence
 Data Visualization
 KPI Design
 Interactive Reporting
-📸 Dashboard Preview
+# 📸 Dashboard Preview  
 
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/30faeef3-548b-4657-894e-b6f6ed250b27" />
+<img width="1920" height="1080" alt="Screenshot 2026-07-31 190149" src="https://github.com/user-attachments/assets/cace2fc1-74cf-4882-a0cf-491e8d48dc28" />
+<img width="1920" height="1080" alt="Screenshot 2026-07-31 190342" src="https://github.com/user-attachments/assets/8fcfa3bd-6eba-48a8-aa3d-0d8bf1109099" />
+<img width="1920" height="1080" alt="Screenshot 2026-07-31 190413" src="https://github.com/user-attachments/assets/390a37a8-8f83-43d7-82c1-1176d1c6ee87" />
+<img width="1920" height="1080" alt="Screenshot 2026-07-31 190443" src="https://github.com/user-attachments/assets/b59baafd-4160-4f42-94ef-dccc32857299" />
+<img width="1920" height="1080" alt="Screenshot 2026-07-31 190505" src="https://github.com/user-attachments/assets/6761e1da-70d7-4501-bf8a-808e6c44386e" />
+<img width="1920" height="1080" alt="Screenshot 2026-07-31 190534" src="https://github.com/user-attachments/assets/e60e4231-9634-4f0e-9b71-88e8c07839ab" />
+<img width="1920" height="1080" alt="Screenshot 2026-07-31 190554" src="https://github.com/user-attachments/assets/2397a568-5db8-4f12-8290-b36d4d96af4f" />
+<img width="1920" height="1080" alt="Screenshot 2026-07-31 190623" src="https://github.com/user-attachments/assets/822b15b7-8829-49a9-94d5-c3d8bbde81f6" />
+<img width="1920" height="1080" alt="Screenshot 2026-07-31 190643" src="https://github.com/user-attachments/assets/27a3c9ac-0f29-4ad5-b651-793f0186d56d" />
+<img width="1920" height="1080" alt="Screenshot 2026-07-31 190705" src="https://github.com/user-attachments/assets/cca42d2a-c854-42ce-9955-f8239afcbb58" />
+
 
 ⭐ Project Outcome
 
